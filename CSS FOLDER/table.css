@@ -1,0 +1,94 @@
+.Main-Division-Table {
+
+    width: 400px;
+}
+
+
+.Main-Division-Table table {
+
+    width: 100%;
+    height: auto;
+    padding: 10px 10px 10px 10px;
+    text-align: center;
+}
+
+
+.Main-Division-Table thead {
+
+    background-color: rgb(134, 219, 187);
+}
+
+
+.Main-Division-Table th {
+
+    padding: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+.Main-Division-Table td {
+
+    padding: 15px;
+    font-size: 20px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.9s;
+}
+
+
+.status {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+.update {
+
+    background-color: rgba(45, 145, 212, 0.747);
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 10px 10px 10px;
+    border-radius: 4px;
+    transition: opacity 1s;
+}
+
+
+.update:hover {
+
+    opacity: 0.9;
+}
+
+
+.update:active {
+
+    opacity: 0.3;
+}
+
+
+.delete {
+
+    background-color: rgba(45, 145, 212, 0.747);
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 10px 10px 10px;
+    border-radius: 4px;
+    transition: opacity 1s;
+}
+
+
+.delete:hover {
+
+    opacity: 0.9;
+}
+
+
+.delete:active {
+
+    opacity: 0.3;
+}

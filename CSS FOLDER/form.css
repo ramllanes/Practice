@@ -1,0 +1,65 @@
+.Information-Form {
+
+    border: 1px solid black;
+    width: 400px;   
+    position: absolute;
+    top: 5%;
+    left: 45%;
+}
+
+
+.title {
+
+    display: flex;
+    justify-content: center;
+    text-transform: uppercase;
+}
+
+
+.input-fields {
+
+    padding: 10px 10px 10px 10px;
+    display: inline-block;
+}
+
+
+.input-fields input {
+    
+    height: 30px;
+    box-shadow: 0 8px 20px rgba(71, 70, 70, 0.1);
+    border:  3px outset lightgray;
+}
+
+
+.FirstName {
+
+    margin-right: 1rem;
+}
+
+
+.input-fields label {
+
+    padding: 10px 10px 10px 10px;
+    margin-left: 9rem;
+}
+
+
+.button {
+
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+
+.button button {
+
+    padding: 10px 10px 10px 10px;
+    color: white;
+    background-color: rgba(45, 145, 212, 0.747);
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 10px;
+}

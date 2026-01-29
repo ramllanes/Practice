@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS FOLDER/style.css">
+    <link rel="stylesheet" href="CSS FOLDER/button.css">
+</head>
+<body>
+   
+
+        <div class="Calculator">
+            <button id="btn" onclick="buttonClick()">Calculator</button>
+        </div>    
+        
+        <div class="Employee">
+            <button id="List" onclick="EmployeeList()">EMPLOYEE_LIST</button>
+        </div>
+
+        <div class="AsideBar">
+            <button id="AsideBar" onclick="SideBar()">AsideBar</button>
+        </div>
+
+        <div class="Main-Division" style="display: none;" id="Calculator-Division">
+            <input class="Input-Number" type="text" id="display" disabled>
+            <div class="First-GroupNumber">
+                 <button onclick="ClearFields('AC')">AC</button>
+                 <button onclick="funcValue('+/-')">+/-</button>
+                 <button onclick="funcValue('%')">%</button>
+                 <button onclick="Division('/')">/</button>
+            </div>
+
+
+            <div class="Second-GroupNumber">
+                <button onclick="funcValue('7')">7</button>
+                <button onclick="funcValue('8')">8</button>
+                <button onclick="funcValue('9')">9</button>
+                <button onclick="Multiply('*')">*</button>
+            </div>
+
+
+            <div class="Third-GroupNumber">
+                <button onclick="funcValue('4')">4</button>
+                <button onclick="funcValue('5')">5</button>
+                <button onclick="funcValue('6')">6</button>
+                <button onclick="Substraction('-')">-</button>
+            </div>
+
+            <div class="Fourt-GroupNumber">
+                <button onclick="funcValue('1')">1</button>
+                <button onclick="funcValue('2')">2</button>
+                <button onclick="funcValue('3')">3</button>
+                <button onclick="Addition('+')">+</button>
+            </div>
+
+             <div class="Fifth-GroupNumber">
+                <button onclick="funcValue('0')">0</button>
+                <button onclick="funcValue('.')">.</button>
+                <button onclick="calculate()">=</button>
+               
+            </div>
+            
+        </div>
+
+        <script src="javascript/script.js"></script>
+        <script src="javascript/button.js"></script>
+    
+</body>
+</html>

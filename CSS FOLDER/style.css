@@ -1,0 +1,127 @@
+.Main-Division {
+
+    width: 300px;
+    height: 400px;
+    position: absolute;
+    top: 10%;
+    left: 40%;
+    background-color: rgb(137, 206, 174);
+    border-radius: 10px;
+    padding: 10px 10px 0px 10px;
+}
+
+
+.Input-Number {
+
+    padding: 10px 10px 10px 10px;
+    width: 92%;
+    height: 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    background-color: white;
+}
+
+
+.First-GroupNumber {
+
+    padding: 10px 10px 10px 10px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.First-GroupNumber button {
+
+    width: 100px;
+    height: 50px;
+    margin-left: 10px;
+    background-color: rgb(254, 254, 255);
+    border:  8px outset lightgray;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+.Second-GroupNumber {
+
+    padding: 10px 10px 10px 10px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.Second-GroupNumber button {
+
+    width: 100px;
+    height: 50px;
+    margin-left: 10px;
+    background-color: rgb(254, 254, 255);
+    border:  8px outset lightgray;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+.Third-GroupNumber {
+
+    padding: 10px 10px 10px 10px;
+    display: flex;
+    justify-content: center;    
+}
+
+
+.Third-GroupNumber button {
+
+    width: 100px;
+    height: 50px;
+    margin-left: 10px;
+    background-color: rgb(254, 254, 255);
+    border:  8px outset lightgray;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+.Fourt-GroupNumber {
+
+    padding: 10px 10px 10px 10px;
+    display: flex;
+    justify-content: center; 
+}
+
+
+.Fourt-GroupNumber button {
+
+    width: 100px;
+    height: 50px;
+    margin-left: 10px;
+    background-color: rgb(254, 254, 255);
+    border:  8px outset lightgray;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+.Fifth-GroupNumber {
+
+    padding: 10px 10px 10px 10px;
+    display: flex;
+    justify-content: center; 
+}
+
+
+.Fifth-GroupNumber button {
+
+     width: 100px;
+    height: 50px;
+    margin-left: 10px;
+    background-color: rgb(254, 254, 255);
+    border:  8px outset lightgray;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 700;
+}

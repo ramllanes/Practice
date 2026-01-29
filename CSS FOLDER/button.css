@@ -1,0 +1,49 @@
+.Calculator {
+
+    position: absolute;
+    top: 10%;
+    left: 50%;
+}
+
+
+.Calculator button {
+
+    padding: 10px 20px 10px 20px;
+    background-color: rgb(129, 129, 209);
+    border: 8px groove rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+
+.Employee {
+
+    position: absolute;
+    top: 10%;
+    left: 30%;
+}
+
+
+.Employee button {
+
+    padding: 10px 20px 10px 20px;
+    background-color: rgb(129, 129, 209);
+    border: 8px groove rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+
+.AsideBar {
+
+    position: absolute;
+    top: 10%;
+    left: 15%;
+}
+
+
+.AsideBar button {
+
+    padding: 10px 20px 10px 20px;
+    background-color: rgb(129, 129, 209);
+    border: 8px groove rgb(255, 255, 255);
+    cursor: pointer;
+}   
