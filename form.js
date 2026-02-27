@@ -29,8 +29,9 @@ Form.addEventListener("submit", function (e) {
 
   information.push(newUser);
 
-  saveUsers(newUser);
-  
+  saveUsers(information);
+  DataRetrieve(newUser);
+
   Form.reset();
 });
 
