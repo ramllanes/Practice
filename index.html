@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- <div style="display: flex; align-items: center; justify-content: center; height: 200px;">
+        <form id="nameForm">
+            <input id="inputArray" type="text" name="name">
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <div id="output" style="text-align:center;"></div> -->
+
+    <script src="app.js"></script>
+
+    <section
+      style="
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      "
+    >
+      <form action="" id="UserInformation">
+        <div>
+          <input id="fname" type="text" required />
+        </div>
+        <div>
+          <input id="lname" type="text" required />
+        </div>
+        <div>
+          <input id="location" type="text" required />
+        </div>
+        <div>
+          <input id="email" type="email" required />
+        </div>
+        <div style="display: flex; justify-content: center">
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Location</th>
+            <th>Email</th>
+          </tr>
+        </thead>    
+        <tbody id="Data"></tbody>
+      </table>
+    </section>
+
+   <script type="module" src="form.js"></script>
+
+  </body>
+</html>
